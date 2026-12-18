@@ -8,11 +8,11 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.sazalstudy.blockpuzzlegame"
-        minSdk = 23
-        targetSdk = 35
-        versionCode = 2
-        versionName = "1.1"
+        applicationId = "com.sazalstudy.blockpuzzle.android10"
+        minSdk = 21
+        targetSdk = 28
+        versionCode = 3
+        versionName = "1.2"
     }
 
     compileOptions {
