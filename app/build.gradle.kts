@@ -4,15 +4,15 @@ plugins {
 }
 
 android {
-    namespace = "com.sazalstudy.blockpuzzle"
+    namespace = "com.sazalstudy.blockpuzzle.game2026"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.sazalstudy.blockpuzzle.android10"
+        applicationId = "com.sazalstudy.blockpuzzle.game2026"
         minSdk = 21
         targetSdk = 28
-        versionCode = 3
-        versionName = "1.2"
+        versionCode = 4
+        versionName = "1.3"
     }
 
     compileOptions {
